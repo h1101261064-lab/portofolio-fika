@@ -1,0 +1,524 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fika Velia | Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<!-- Dekorasi bunga dan bintang -->
+<div class="floating-decor" aria-hidden="true">
+    <span class="decor flower flower-1">✿</span>
+    <span class="decor flower flower-2">❀</span>
+    <span class="decor flower flower-3">✿</span>
+    <span class="decor flower flower-4">✿</span>
+    <span class="decor flower flower-5">✿</span>
+
+    <span class="decor sparkle sparkle-1">✧</span>
+    <span class="decor sparkle sparkle-2">✦</span>
+    <span class="decor sparkle sparkle-3">✧</span>
+    <span class="decor sparkle sparkle-4">✦</span>
+    <span class="decor sparkle sparkle-5">✦</span>
+
+    <span class="decor heart-1">♡</span>
+    <span class="decor heart-2">♡</span>
+    <span class="decor heart-3">♡</span>
+    <span class="decor heart-4">♡</span>
+    <span class="decor heart-5">♡</span>
+</div>
+
+
+<div class="floral-decor">
+    <span class="deco flower1">🌼</span>
+    <span class="deco flower2">🌸</span>
+    <span class="deco leaf1">🌿</span>
+    <span class="deco heart1">♡</span>
+    <span class="deco star1">✧</span>
+</div>
+
+<div class="floating-decor">
+    <span>🌸</span>
+    <span>♡</span>
+    <span>🌷</span>
+    <span>💗</span>
+    <span>🌼</span>
+    <span>💕</span>
+    <span>🌸</span>
+    <span>♡</span>
+    <span>🌷</span>
+    <span>💗</span>
+</div>
+
+    <!-- NAVIGASI -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">Fika Velia<span>.</span></a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Buka menu" aria-expanded="false">☰</button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">Tentang Saya</a></li>
+                <li><a href="#education">Pendidikan</a></li>
+                <li><a href="#hobbies">Hobi</a></li>
+                <li><a href="#skills">Keahlian</a></li>
+                <li><a href="#contact">Kontak</a></li>
+                <a href="#partisi">Partisi</a>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- BERANDA -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="greeting">WELCOME TO MY PORTFOLIO</p>
+            <h1>Hi, I'm <span>Fika Velia Ramadhani!</span></h1>
+            <h2>Mahasiswa Sistem Informasi</h2>
+
+            <p>
+                Selamat datang di website portofolio saya.
+                Di sini, kamu bisa mengenal saya, perjalanan pendidikan,
+                serta hal-hal yang saya sukai.
+            </p>
+
+            <a href="#about" class="btn">Kenali Saya</a>
+        </div>
+
+        <div class="hero-image">
+            <img src="assets/fika.jpeg.jpeg"
+                alt="Foto profil Fika" class="profile-photo">
+        </div>
+    </section>
+
+    <!-- TENTANG SAYA -->
+    <section id="about" class="about section">
+        <div class="container">
+            <h2 class="section-title">Tentang <span>Saya</span></h2>
+            <p class="section-subtitle">Sedikit cerita tentang diri saya</p>
+
+            <div class="about-card">
+                <p>
+                    Halo! Saya Fika Velia Ramadhani, mahasiswa Program Studi
+                    Sistem Informasi di Universitas Tanjungpura.
+                    Saya memiliki ketertarikan pada bidang teknologi
+                    informasi dan senang mempelajari hal-hal baru.
+                    Melalui pengalaman belajar dan kegiatan yang saya sukai,
+                    saya ingin terus mengembangkan kemampuan diri,
+                    menambah pengalaman, dan mempersiapkan masa depan.
+                </p>
+            </div>
+        </div>
+    </section>
+
+
+<!-- Kartu catatan -->
+<div class="note-card">
+    <div class="note-decoration">୨୧</div>
+
+    <h3>A Little Note ♡</h3>
+
+    <p>
+        Every little moment is part of my story.
+        Keep growing, keep learning, and enjoy
+        every beautiful journey.
+    </p>
+
+    <span class="note-flower">✿</span>
+</div>
+
+
+    <!-- RIWAYAT PENDIDIKAN -->
+    
+<section id="education" class="education section">
+    <div class="container">
+
+        <h2 class="section-title">
+            Riwayat <span>Pendidikan</span>
+        </h2>
+
+        <p class="section-subtitle">
+            Perjalanan pendidikan saya hingga saat ini.
+        </p>
+
+        <div class="education-container">
+
+            <!-- PENDIDIKAN UNTAN -->
+            <div class="education-card">
+
+                <div class="education-icon">🎓</div>
+
+                <div class="education-info">
+
+                    <h3>Universitas Tanjungpura (UNTAN)</h3>
+
+                    <p class="education-level">
+                        Perguruan Tinggi
+                    </p>
+
+                    <button class="school-title"
+                        onclick="toggleGallery('untanGallery')">
+                        Lihat Kenangan UNTAN ♡
+                        <span>✿ Klik untuk melihat kenangan</span>
+                    </button>
+
+                    <div class="school-gallery" id="untanGallery">
+
+                        <h3>My University Memories 🌼</h3>
+
+                        <div class="school-photos">
+
+                            <div class="photo-frame">
+                                <img src="assets/untan 1.jpeg" alt="Memories UNTAN 1">
+                            </div>
+
+                            <div class="photo-frame">
+                                <img src="assets/untan 2.jpeg" alt="Memories UNTAN 2">
+                            </div>
+
+                            <div class="photo-frame">
+                                <img src="assets/untan 3.jpeg" alt="Memories UNTAN 3">
+                            </div>
+
+                            <div class="photo-frame">
+                                <img src="assets/untan 4.jpeg" alt="Memories UNTAN 4">
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <p>
+                        Saat ini, saya sedang menempuh pendidikan di
+                        Universitas Tanjungpura, Program Studi Sistem
+                        Informasi. Saya terus mengembangkan pengetahuan
+                        dan keterampilan di bidang teknologi informasi
+                        serta mempersiapkan diri untuk menghadapi dunia
+                        kerja di masa depan.
+                    </p>
+
+                </div>
+            </div>
+
+
+            <!-- PENDIDIKAN SMA -->
+            <div class="education-card">
+
+                <div class="education-icon">🏫</div>
+
+                <div class="education-info">
+
+                    <h3>SMA Negeri 2 Pontianak</h3>
+
+                    <p class="education-level">
+                        Sekolah Menengah Atas
+                    </p>
+
+                    <button class="school-title"
+                        onclick="toggleGallery('schoolGallery')">
+                        Lihat Kenangan SMA ♡
+                        <span>✿ Klik untuk melihat kenangan</span>
+                    </button>
+
+                    <div class="school-gallery" id="schoolGallery">
+
+                        <h3>Little Memories 🌷</h3>
+
+                        <div class="school-photos">
+
+                            <div class="photo-frame">
+                                <img src="assets/SMA 1.jpeg" alt="Potret Kenangan">
+                            </div>
+
+                            <div class="photo-frame">
+                                <img src="assets/SMA 2.jpeg" alt="Momen Bersama">
+                            </div>
+
+                            <div class="photo-frame">
+                                <img src="assets/SMA 3.jpeg" alt="Bersama">
+                            </div>
+
+                            <div class="photo-frame">
+                                <img src="assets/SMA 4.jpeg" alt="Kenangan Sekolah">
+                            </div>
+
+                            <div class="photo-frame">
+                                <img src="assets/SMA 5.jpeg" alt="Momen Berharga">
+                            </div>
+
+                            <div class="photo-frame">
+                                <img src="assets/SMA 6.jpeg" alt="Memories">
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <p>
+                        Menempuh pendidikan menengah atas di SMA Negeri
+                        2 Pontianak, tempat saya memperoleh ilmu
+                        pengetahuan, mengembangkan kemampuan diri,
+                        serta belajar untuk menjadi pribadi yang lebih
+                        disiplin dan bertanggung jawab.
+                    </p>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+    <!-- HOBI -->
+    <section id="hobbies" class="hobbies section">
+        <div class="container">
+            <h2 class="section-title">Hobi <span>Saya</span></h2>
+            <p class="section-subtitle">
+                Hal-hal yang saya sukai dan pengalaman yang berkesan.
+            </p>
+
+            <!-- BAKING -->
+            <h3 class="hobby-heading">🧁 Baking</h3>
+
+            <div class="baking-card">
+                <img src="assets/kue fika.jpeg"
+                    alt="Kue hasil baking Fika" class="baking-photo">
+
+                <div class="hobby-info">
+                    <h3>Baking</h3>
+                    <p>
+                        Saya menyukai baking karena dapat mencoba berbagai
+                        resep, berkreasi membuat kue, dan menghasilkan
+                        sesuatu yang bisa dinikmati bersama orang lain.
+                        Bagi saya, baking merupakan kegiatan yang
+                        menyenangkan untuk mengasah kreativitas.
+                    </p>
+                </div>
+            </div>
+
+            <!-- TRAVELLING HORIZONTAL -->
+            
+<h3 class="hobby-heading travel-heading">✈️ My Little Journey</h3>
+
+<p class="travel-description">
+    Saya senang travelling untuk mengunjungi tempat-tempat
+    baru, menikmati pemandangan, dan menciptakan pengalaman
+    yang berkesan. Setiap perjalanan memiliki cerita dan
+    kenangan tersendiri. ♡
+</p>
+
+<div class="travel-gallery">
+
+    <article class="travel-card">
+        <div class="travel-photo">
+            <img src="assets/Bromo.jpeg"
+                 alt="Perjalanan di Magelang"
+                 onclick="openTravelPhoto(this)">
+        </div>
+        <h4>Bromo 🌿</h4>
+        <p>A beautiful little journey</p>
+    </article>
+
+    <article class="travel-card">
+        <div class="travel-photo">
+            <img src="assets/jogja.jpeg.jpeg"
+                 alt="Perjalanan di Jogja"
+                 onclick="openTravelPhoto(this)">
+        </div>
+        <h4>Yogyakarta 🌼</h4>
+        <p>Memories worth keeping</p>
+    </article>
+
+    <article class="travel-card">
+        <div class="travel-photo">
+            <img src="assets/pulau temajo.jpeg"
+                 alt="Perjalanan di pulau temajo"
+                 onclick="openTravelPhoto(this)">
+        </div>
+       <h4>Pulau Temajo 🌴</h4>
+       <p>A beautiful little island</p>
+    </article>
+
+    <article class="travel-card">
+        <div class="travel-photo">
+            <img src="assets/temanggung.jpeg"
+                 alt="Perjalanan di Temanggung"
+                 onclick="openTravelPhoto(this)">
+        </div>
+        <h4>Temanggung 🍃</h4>
+        <p>A lovely place to remember</p>
+    </article>
+
+    <article class="travel-card">
+        <div class="travel-photo">
+            <img src="assets/borobudur.jpeg"
+                 alt="Perjalanan di Borobudur"
+                 onclick="openTravelPhoto(this)">
+        </div>
+        <h4>Borobudur 🏛️</h4>
+        <p>One of my travel memories</p>
+    </article>
+
+    <article class="travel-card">
+        <div class="travel-photo">
+            <img src="assets/prambanan.jpeg"
+                alt="Perjalanan di Candi Prambanan"
+                onclick="openTravelPhoto(this)">
+        </div>
+        <h4>Prambanan 🛕</h4>
+        <p>A beautiful historical place</p>
+    </article>
+
+</div>
+
+<p class="gallery-hint">
+    ✧ Klik foto untuk melihat lebih dekat ✧
+</p>
+
+<div id="travelLightbox" class="travel-lightbox"
+     onclick="closeTravelPhoto()">
+    <span class="travel-close">&times;</span>
+    <img id="travelLightboxImage" src="" alt="Foto perjalanan">
+</div>
+
+
+    <!-- KEAHLIAN -->
+    <section id="skills" class="skills section">
+        <div class="container">
+            <h2 class="section-title">Keahlian <span>Saya</span></h2>
+            <p class="section-subtitle">
+                Kemampuan yang sedang saya pelajari dan kembangkan.
+            </p>
+
+            <div class="skills-container">
+                <div class="skill-card">
+                    <span>💻</span>
+                    <h3>Teknologi Informasi</h3>
+                    <p>Mempelajari dasar-dasar teknologi dan sistem informasi.</p>
+                </div>
+
+                <div class="skill-card">
+                    <span>🐍</span>
+                    <h3>Pemrograman</h3>
+                    <p>Mempelajari dasar pemrograman Python dan logika program.</p>
+                </div>
+
+                <div class="skill-card">
+                    <span>🤝</span>
+                    <h3>Kerja Sama</h3>
+                    <p>Belajar bekerja sama dan berkomunikasi dalam tim.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<section id="partisi" class="partisi-section">
+    <div class="partisi-container">
+
+        <div class="partisi-heading">
+            <span class="partisi-label">LEARNING CORNER</span>
+            <h2>Materi Pembelajaran</h2>
+            <p>
+                Temukan berbagai materi menarik dan pelajari
+                setiap pembahasan sesuai partisinya.
+            </p>
+        </div>
+
+        <div id="partisi-list" class="partisi-grid"></div>
+
+        <div id="materi-list"></div>
+
+        <div id="materi-detail"></div>
+
+    </div>
+</section>
+
+
+<!-- FAVORITE QUOTE -->
+<section class="favorite-quote section" id="favorite-quote">
+    <div class="container">
+
+        <div class="quote-card">
+            <span class="quote-flower">✿</span>
+
+            <p class="quote-subtitle">A LITTLE REMINDER FOR MYSELF</p>
+
+            <h2>Favorite Quote ♡</h2>
+
+            <div class="quote-line"></div>
+
+            <p class="quote-text" id="quoteText">
+                "Every little step is part of a beautiful journey."
+            </p>
+
+            <p class="quote-author">
+                — A reminder to keep growing 🌷
+            </p>
+
+            <button class="quote-button" onclick="changeQuote()">
+                Another Quote ✧
+            </button>
+        </div>
+
+    </div>
+</section>
+
+
+    <!-- KONTAK -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <h2 class="section-title">Kontak <span>Saya</span></h2>
+            <p class="section-subtitle">
+                Jangan ragu untuk menghubungi saya melalui kontak berikut.
+            </p>
+
+            <div class="contact-container">
+
+                <a href="https://wa.me/6282156340066"
+                    target="_blank" rel="noopener noreferrer"
+                    class="contact-item">
+                    <div class="contact-icon">💬</div>
+                    <div>
+                        <h3>WhatsApp</h3>
+                        <p>Hubungi saya melalui WhatsApp</p>
+                    </div>
+                </a>
+
+                <a href="https://www.instagram.com/fikaveliaa/"
+                    target="_blank" rel="noopener noreferrer"
+                    class="contact-item">
+                    <div class="contact-icon">📸</div>
+                    <div>
+                        <h3>Instagram</h3>
+                        <p>@fikaveliaa</p>
+                    </div>
+                </a>
+
+                <a href="fikavr18@gmail.com.com"
+                    class="contact-item">
+                    <div class="contact-icon">✉️</div>
+                    <div>
+                        <h3>Email</h3>
+                        <p>fikavr18@gmail.com</p>
+                    </div>
+                </a>
+
+            </div>
+
+            <p class="contact-note">
+                Terima kasih telah mengunjungi website portofolio saya 💗
+            </p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© <span id="year"></span> Fika Ramadhani. Dibuat dengan 💗</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
